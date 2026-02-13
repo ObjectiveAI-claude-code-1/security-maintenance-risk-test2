@@ -1,6 +1,6 @@
 {
   "type": "scalar.function",
-  "description": "Evaluates security and maintenance viability of software library adoption. Returns a normalized risk score from 0-1 where 0 indicates fatal security/maintenance flaws and 1 indicates strong trustworthiness and long-term viability. Evaluates supply chain security (cryptographic signing, maintainer governance, security policies), obsolescence risk (platform currency, maintenance cadence), and API stability guarantees (SemVer compliance, deprecation policies, LTS releases). Context-sensitive: same library scores differently for hobby vs. regulated projects, short-term MVP vs. 10-year infrastructure, team's release cadence.",
+  "description": "Evaluates security and maintenance viability of library adoption. Returns 0-1 score where 0=fatal flaws, 1=strong trustworthiness. Assesses supply chain security, obsolescence risk, API stability with context-dependent weighting.",
   "input_schema": {
     "type": "object",
     "properties": {
