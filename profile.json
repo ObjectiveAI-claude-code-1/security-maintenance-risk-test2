@@ -1,0 +1,25 @@
+{
+  "description": "Default profile",
+  "tasks": [
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "supply-chain-security-scorer",
+      "commit": "b8d9734ae977cc311ff83784414f598afbc96da0"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "obsolescence-risk-scorer",
+      "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "api-stability-scorer",
+      "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54"
+    }
+  ],
+  "profile": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

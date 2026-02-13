@@ -1,0 +1,672 @@
+[
+  {
+    "value": {
+      "item": "Python cryptography library, v3.4.8. GPG-signed releases from 5 active maintainers across multiple organizations. Published SECURITY.md with 48-hour vulnerability response commitment. Tests against Python 3.8-3.13. Strict SemVer adherence, major versions every 2-3 years. LTS releases every 2 years with 5-year security patch support. Reproducible builds documented. OpenSSF best practices badge. Apache Software Foundation backing.",
+      "context": {
+        "project_name": "FinTech Payment System",
+        "security_level": "regulated",
+        "project_lifetime": "long_term",
+        "deployment_environment": "Python 3.11",
+        "team_size": "large",
+        "release_cadence": "monthly",
+        "additional_context": "PCI DSS compliance required, must support for 10+ years"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "supply-chain-security-scorer",
+        "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+        "input": {
+          "library_description": "Python cryptography library, v3.4.8. GPG-signed releases from 5 active maintainers across multiple organizations. Published SECURITY.md with 48-hour vulnerability response commitment. Tests against Python 3.8-3.13. Strict SemVer adherence, major versions every 2-3 years. LTS releases every 2 years with 5-year security patch support. Reproducible builds documented. OpenSSF best practices badge. Apache Software Foundation backing.",
+          "project_security_level": "regulated",
+          "project_lifetime": "long_term",
+          "deployment_environment": "Python 3.11"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "obsolescence-risk-scorer",
+        "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+        "input": {
+          "library_description": "Python cryptography library, v3.4.8. GPG-signed releases from 5 active maintainers across multiple organizations. Published SECURITY.md with 48-hour vulnerability response commitment. Tests against Python 3.8-3.13. Strict SemVer adherence, major versions every 2-3 years. LTS releases every 2 years with 5-year security patch support. Reproducible builds documented. OpenSSF best practices badge. Apache Software Foundation backing.",
+          "project_lifetime": "long_term",
+          "deployment_environment": "Python 3.11",
+          "team_size": "large"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "api-stability-scorer",
+        "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+        "input": {
+          "library_description": "Python cryptography library, v3.4.8. GPG-signed releases from 5 active maintainers across multiple organizations. Published SECURITY.md with 48-hour vulnerability response commitment. Tests against Python 3.8-3.13. Strict SemVer adherence, major versions every 2-3 years. LTS releases every 2 years with 5-year security patch support. Reproducible builds documented. OpenSSF best practices badge. Apache Software Foundation backing.",
+          "release_cadence": "monthly",
+          "project_security_level": "regulated",
+          "team_size": "large"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "item": "JavaScript date formatting library, v1.2.3. Unsigned releases. Single maintainer (hobbyist developer). No SECURITY.md. Targets Node 12-16, no testing on Node 18+. Version 1.2.3, claims SemVer but broke in v1.2.0 (minor version breaking change). No changelog. Last commit 6 months ago. 15 open issues, no responses. Pre-commit hook prevents release signing.",
+      "context": {
+        "project_name": "Personal Blog",
+        "security_level": "hobby",
+        "project_lifetime": "short_term",
+        "deployment_environment": "Node 18",
+        "team_size": "solo",
+        "release_cadence": "weekly"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "supply-chain-security-scorer",
+        "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+        "input": {
+          "library_description": "JavaScript date formatting library, v1.2.3. Unsigned releases. Single maintainer (hobbyist developer). No SECURITY.md. Targets Node 12-16, no testing on Node 18+. Version 1.2.3, claims SemVer but broke in v1.2.0 (minor version breaking change). No changelog. Last commit 6 months ago. 15 open issues, no responses. Pre-commit hook prevents release signing.",
+          "project_security_level": "hobby",
+          "project_lifetime": "short_term",
+          "deployment_environment": "Node 18"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "obsolescence-risk-scorer",
+        "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+        "input": {
+          "library_description": "JavaScript date formatting library, v1.2.3. Unsigned releases. Single maintainer (hobbyist developer). No SECURITY.md. Targets Node 12-16, no testing on Node 18+. Version 1.2.3, claims SemVer but broke in v1.2.0 (minor version breaking change). No changelog. Last commit 6 months ago. 15 open issues, no responses. Pre-commit hook prevents release signing.",
+          "project_lifetime": "short_term",
+          "deployment_environment": "Node 18",
+          "team_size": "solo"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "api-stability-scorer",
+        "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+        "input": {
+          "library_description": "JavaScript date formatting library, v1.2.3. Unsigned releases. Single maintainer (hobbyist developer). No SECURITY.md. Targets Node 12-16, no testing on Node 18+. Version 1.2.3, claims SemVer but broke in v1.2.0 (minor version breaking change). No changelog. Last commit 6 months ago. 15 open issues, no responses. Pre-commit hook prevents release signing.",
+          "release_cadence": "weekly",
+          "project_security_level": "hobby",
+          "team_size": "solo"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "item": "Go HTTP client library. Maintained by HashiCorp. Releases signed with GPG keys published on company website. 3 active maintainers, code review required for all PRs. Clear security policy with private reporting to security@hashicorp.com. Targets Go 1.16+. Strict SemVer. Major versions every 2-3 years. BUT: Pre-1.0 (version 0.9.0), breaking changes every minor release. No LTS concept. Comprehensive changelog and deprecation policy.",
+      "context": {
+        "project_name": "Startup SaaS",
+        "security_level": "commercial",
+        "project_lifetime": "medium_term",
+        "deployment_environment": "Go 1.20",
+        "team_size": "small",
+        "release_cadence": "weekly"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "supply-chain-security-scorer",
+        "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+        "input": {
+          "library_description": "Go HTTP client library. Maintained by HashiCorp. Releases signed with GPG keys published on company website. 3 active maintainers, code review required for all PRs. Clear security policy with private reporting to security@hashicorp.com. Targets Go 1.16+. Strict SemVer. Major versions every 2-3 years. BUT: Pre-1.0 (version 0.9.0), breaking changes every minor release. No LTS concept. Comprehensive changelog and deprecation policy.",
+          "project_security_level": "commercial",
+          "project_lifetime": "medium_term",
+          "deployment_environment": "Go 1.20"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "obsolescence-risk-scorer",
+        "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+        "input": {
+          "library_description": "Go HTTP client library. Maintained by HashiCorp. Releases signed with GPG keys published on company website. 3 active maintainers, code review required for all PRs. Clear security policy with private reporting to security@hashicorp.com. Targets Go 1.16+. Strict SemVer. Major versions every 2-3 years. BUT: Pre-1.0 (version 0.9.0), breaking changes every minor release. No LTS concept. Comprehensive changelog and deprecation policy.",
+          "project_lifetime": "medium_term",
+          "deployment_environment": "Go 1.20",
+          "team_size": "small"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "api-stability-scorer",
+        "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+        "input": {
+          "library_description": "Go HTTP client library. Maintained by HashiCorp. Releases signed with GPG keys published on company website. 3 active maintainers, code review required for all PRs. Clear security policy with private reporting to security@hashicorp.com. Targets Go 1.16+. Strict SemVer. Major versions every 2-3 years. BUT: Pre-1.0 (version 0.9.0), breaking changes every minor release. No LTS concept. Comprehensive changelog and deprecation policy.",
+          "release_cadence": "weekly",
+          "project_security_level": "commercial",
+          "team_size": "small"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "item": "Python 2.7-only date parsing library. Last significant commit October 2015. Single maintainer account appears inactive. No SECURITY.md. 47 open issues, oldest from 2018 unanswered. Pre-1.0 forever (version 0.2.5). No releases in 8+ years. Dependency tree includes 3 packages with known CVEs (unpatched for 2+ years).",
+      "context": {
+        "project_name": "Internal Data Service",
+        "security_level": "commercial",
+        "project_lifetime": "long_term",
+        "deployment_environment": "Python 3.10",
+        "team_size": "medium"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "supply-chain-security-scorer",
+        "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+        "input": {
+          "library_description": "Python 2.7-only date parsing library. Last significant commit October 2015. Single maintainer account appears inactive. No SECURITY.md. 47 open issues, oldest from 2018 unanswered. Pre-1.0 forever (version 0.2.5). No releases in 8+ years. Dependency tree includes 3 packages with known CVEs (unpatched for 2+ years).",
+          "project_security_level": "commercial",
+          "project_lifetime": "long_term",
+          "deployment_environment": "Python 3.10"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "obsolescence-risk-scorer",
+        "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+        "input": {
+          "library_description": "Python 2.7-only date parsing library. Last significant commit October 2015. Single maintainer account appears inactive. No SECURITY.md. 47 open issues, oldest from 2018 unanswered. Pre-1.0 forever (version 0.2.5). No releases in 8+ years. Dependency tree includes 3 packages with known CVEs (unpatched for 2+ years).",
+          "project_lifetime": "long_term",
+          "deployment_environment": "Python 3.10",
+          "team_size": "medium"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "api-stability-scorer",
+        "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+        "input": {
+          "library_description": "Python 2.7-only date parsing library. Last significant commit October 2015. Single maintainer account appears inactive. No SECURITY.md. 47 open issues, oldest from 2018 unanswered. Pre-1.0 forever (version 0.2.5). No releases in 8+ years. Dependency tree includes 3 packages with known CVEs (unpatched for 2+ years).",
+          "release_cadence": "monthly",
+          "project_security_level": "commercial",
+          "team_size": "medium"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "item": "Rust async runtime, version 0.1.2. First release 6 months ago. 2 active maintainers. Targets Rust 1.70+. Pre-1.0 but with published roadmap to 1.0 in 3 months. API largely stable per maintainers, community feedback incorporated. No GPG signing yet, planning Sigstore adoption by 1.0. Clean dependency tree (3 minimal dependencies). Community adoption growing (15+ projects depend on it). GitHub stars 2K+. Weekly releases. No LTS yet but roadmap includes LTS strategy.",
+      "context": {
+        "project_name": "Distributed Systems Startup",
+        "security_level": "commercial",
+        "project_lifetime": "short_term",
+        "deployment_environment": "Rust 1.71",
+        "team_size": "medium",
+        "release_cadence": "daily"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "supply-chain-security-scorer",
+        "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+        "input": {
+          "library_description": "Rust async runtime, version 0.1.2. First release 6 months ago. 2 active maintainers. Targets Rust 1.70+. Pre-1.0 but with published roadmap to 1.0 in 3 months. API largely stable per maintainers, community feedback incorporated. No GPG signing yet, planning Sigstore adoption by 1.0. Clean dependency tree (3 minimal dependencies). Community adoption growing (15+ projects depend on it). GitHub stars 2K+. Weekly releases. No LTS yet but roadmap includes LTS strategy.",
+          "project_security_level": "commercial",
+          "project_lifetime": "short_term",
+          "deployment_environment": "Rust 1.71"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "obsolescence-risk-scorer",
+        "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+        "input": {
+          "library_description": "Rust async runtime, version 0.1.2. First release 6 months ago. 2 active maintainers. Targets Rust 1.70+. Pre-1.0 but with published roadmap to 1.0 in 3 months. API largely stable per maintainers, community feedback incorporated. No GPG signing yet, planning Sigstore adoption by 1.0. Clean dependency tree (3 minimal dependencies). Community adoption growing (15+ projects depend on it). GitHub stars 2K+. Weekly releases. No LTS yet but roadmap includes LTS strategy.",
+          "project_lifetime": "short_term",
+          "deployment_environment": "Rust 1.71",
+          "team_size": "medium"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "api-stability-scorer",
+        "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+        "input": {
+          "library_description": "Rust async runtime, version 0.1.2. First release 6 months ago. 2 active maintainers. Targets Rust 1.70+. Pre-1.0 but with published roadmap to 1.0 in 3 months. API largely stable per maintainers, community feedback incorporated. No GPG signing yet, planning Sigstore adoption by 1.0. Clean dependency tree (3 minimal dependencies). Community adoption growing (15+ projects depend on it). GitHub stars 2K+. Weekly releases. No LTS yet but roadmap includes LTS strategy.",
+          "release_cadence": "daily",
+          "project_security_level": "commercial",
+          "team_size": "medium"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "item": "Node.js HTTP utility library, v1.0.5. Last new feature added in 2018, no new commits for 2 years except occasional dependency bumps. Targets Node 10-14 (both EOL). No testing against Node 18+. Strictly SemVer since 1.0 but hasn't had major version bump in 5 years. Clear deprecation policy but no migration guides provided. Excellent changelog from 2018, nothing since. Library is 'done' but platform moved on.",
+      "context": {
+        "project_name": "Enterprise Backend",
+        "security_level": "regulated",
+        "project_lifetime": "long_term",
+        "deployment_environment": "Node 18",
+        "team_size": "large",
+        "release_cadence": "quarterly"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "supply-chain-security-scorer",
+        "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+        "input": {
+          "library_description": "Node.js HTTP utility library, v1.0.5. Last new feature added in 2018, no new commits for 2 years except occasional dependency bumps. Targets Node 10-14 (both EOL). No testing against Node 18+. Strictly SemVer since 1.0 but hasn't had major version bump in 5 years. Clear deprecation policy but no migration guides provided. Excellent changelog from 2018, nothing since. Library is 'done' but platform moved on.",
+          "project_security_level": "regulated",
+          "project_lifetime": "long_term",
+          "deployment_environment": "Node 18"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "obsolescence-risk-scorer",
+        "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+        "input": {
+          "library_description": "Node.js HTTP utility library, v1.0.5. Last new feature added in 2018, no new commits for 2 years except occasional dependency bumps. Targets Node 10-14 (both EOL). No testing against Node 18+. Strictly SemVer since 1.0 but hasn't had major version bump in 5 years. Clear deprecation policy but no migration guides provided. Excellent changelog from 2018, nothing since. Library is 'done' but platform moved on.",
+          "project_lifetime": "long_term",
+          "deployment_environment": "Node 18",
+          "team_size": "large"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "api-stability-scorer",
+        "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+        "input": {
+          "library_description": "Node.js HTTP utility library, v1.0.5. Last new feature added in 2018, no new commits for 2 years except occasional dependency bumps. Targets Node 10-14 (both EOL). No testing against Node 18+. Strictly SemVer since 1.0 but hasn't had major version bump in 5 years. Clear deprecation policy but no migration guides provided. Excellent changelog from 2018, nothing since. Library is 'done' but platform moved on.",
+          "release_cadence": "quarterly",
+          "project_security_level": "regulated",
+          "team_size": "large"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "item": "Bioinformatics Python library, version 2.5. Academic backed (university research group). Small team of 2 maintainers plus rotating graduate student interns. Targets Python 3.8+. SemVer strict. 2-year LTS releases. BUT: No cryptographic release signing. Minimal dependency vetting (10+ transitive dependencies, some outdated). Actively developed (2-3 commits weekly). No formal security policy but responsive to reported issues.",
+      "context": {
+        "project_name": "Research Data Pipeline",
+        "security_level": "commercial",
+        "project_lifetime": "medium_term",
+        "deployment_environment": "Python 3.10",
+        "team_size": "small",
+        "release_cadence": "weekly"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "supply-chain-security-scorer",
+        "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+        "input": {
+          "library_description": "Bioinformatics Python library, version 2.5. Academic backed (university research group). Small team of 2 maintainers plus rotating graduate student interns. Targets Python 3.8+. SemVer strict. 2-year LTS releases. BUT: No cryptographic release signing. Minimal dependency vetting (10+ transitive dependencies, some outdated). Actively developed (2-3 commits weekly). No formal security policy but responsive to reported issues.",
+          "project_security_level": "commercial",
+          "project_lifetime": "medium_term",
+          "deployment_environment": "Python 3.10"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "obsolescence-risk-scorer",
+        "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+        "input": {
+          "library_description": "Bioinformatics Python library, version 2.5. Academic backed (university research group). Small team of 2 maintainers plus rotating graduate student interns. Targets Python 3.8+. SemVer strict. 2-year LTS releases. BUT: No cryptographic release signing. Minimal dependency vetting (10+ transitive dependencies, some outdated). Actively developed (2-3 commits weekly). No formal security policy but responsive to reported issues.",
+          "project_lifetime": "medium_term",
+          "deployment_environment": "Python 3.10",
+          "team_size": "small"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "api-stability-scorer",
+        "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+        "input": {
+          "library_description": "Bioinformatics Python library, version 2.5. Academic backed (university research group). Small team of 2 maintainers plus rotating graduate student interns. Targets Python 3.8+. SemVer strict. 2-year LTS releases. BUT: No cryptographic release signing. Minimal dependency vetting (10+ transitive dependencies, some outdated). Actively developed (2-3 commits weekly). No formal security policy but responsive to reported issues.",
+          "release_cadence": "weekly",
+          "project_security_level": "commercial",
+          "team_size": "small"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "item": "PostgreSQL database driver (pgx library). PostgreSQL Global Development Group backing. 15+ active maintainers across multiple organizations. All releases signed with published GPG keys. Targets PostgreSQL 10-15 with active testing. SemVer strict. LTS releases every 2 years with 3-year support window. Comprehensive SECURITY.md with coordinated disclosure. Reproducible builds documented. Monthly releases.",
+      "context": {
+        "project_name": "Data Warehouse",
+        "security_level": "regulated",
+        "project_lifetime": "long_term",
+        "deployment_environment": "PostgreSQL 14",
+        "team_size": "large",
+        "release_cadence": "monthly",
+        "additional_context": "SOC 2 compliance required"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "supply-chain-security-scorer",
+        "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+        "input": {
+          "library_description": "PostgreSQL database driver (pgx library). PostgreSQL Global Development Group backing. 15+ active maintainers across multiple organizations. All releases signed with published GPG keys. Targets PostgreSQL 10-15 with active testing. SemVer strict. LTS releases every 2 years with 3-year support window. Comprehensive SECURITY.md with coordinated disclosure. Reproducible builds documented. Monthly releases.",
+          "project_security_level": "regulated",
+          "project_lifetime": "long_term",
+          "deployment_environment": "PostgreSQL 14"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "obsolescence-risk-scorer",
+        "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+        "input": {
+          "library_description": "PostgreSQL database driver (pgx library). PostgreSQL Global Development Group backing. 15+ active maintainers across multiple organizations. All releases signed with published GPG keys. Targets PostgreSQL 10-15 with active testing. SemVer strict. LTS releases every 2 years with 3-year support window. Comprehensive SECURITY.md with coordinated disclosure. Reproducible builds documented. Monthly releases.",
+          "project_lifetime": "long_term",
+          "deployment_environment": "PostgreSQL 14",
+          "team_size": "large"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "api-stability-scorer",
+        "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+        "input": {
+          "library_description": "PostgreSQL database driver (pgx library). PostgreSQL Global Development Group backing. 15+ active maintainers across multiple organizations. All releases signed with published GPG keys. Targets PostgreSQL 10-15 with active testing. SemVer strict. LTS releases every 2 years with 3-year support window. Comprehensive SECURITY.md with coordinated disclosure. Reproducible builds documented. Monthly releases.",
+          "release_cadence": "monthly",
+          "project_security_level": "regulated",
+          "team_size": "large"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "item": "npm package hijacked in 2021, attacker published malware version. Original maintainer regained control, reissued all releases. BUT: No additional security measures added post-incident. Still unsigned. Single maintainer. No security policy. Dependency tree includes known unfixed CVEs.",
+      "context": {
+        "project_name": "Consumer Mobile App",
+        "security_level": "regulated",
+        "project_lifetime": "medium_term",
+        "deployment_environment": "Node 18",
+        "team_size": "medium",
+        "release_cadence": "weekly"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "supply-chain-security-scorer",
+        "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+        "input": {
+          "library_description": "npm package hijacked in 2021, attacker published malware version. Original maintainer regained control, reissued all releases. BUT: No additional security measures added post-incident. Still unsigned. Single maintainer. No security policy. Dependency tree includes known unfixed CVEs.",
+          "project_security_level": "regulated",
+          "project_lifetime": "medium_term",
+          "deployment_environment": "Node 18"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "obsolescence-risk-scorer",
+        "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+        "input": {
+          "library_description": "npm package hijacked in 2021, attacker published malware version. Original maintainer regained control, reissued all releases. BUT: No additional security measures added post-incident. Still unsigned. Single maintainer. No security policy. Dependency tree includes known unfixed CVEs.",
+          "project_lifetime": "medium_term",
+          "deployment_environment": "Node 18",
+          "team_size": "medium"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "api-stability-scorer",
+        "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+        "input": {
+          "library_description": "npm package hijacked in 2021, attacker published malware version. Original maintainer regained control, reissued all releases. BUT: No additional security measures added post-incident. Still unsigned. Single maintainer. No security policy. Dependency tree includes known unfixed CVEs.",
+          "release_cadence": "weekly",
+          "project_security_level": "regulated",
+          "team_size": "medium"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "item": "Java utility library, version 3.2.1. Multiple maintainers (8+). All releases signed with rotated GPG keys. Strong security policy with bug bounty program. Targets Java 8-21 with active testing on LTS and current versions. Perfect SemVer compliance over 10+ year history. LTS releases every 2 years with 5-year support. Excellent changelog. Used by major enterprises and open-source projects. Foundation backing from Eclipse Foundation.",
+      "context": {
+        "project_name": "Cloud Infrastructure Platform",
+        "security_level": "regulated",
+        "project_lifetime": "long_term",
+        "deployment_environment": "Java 17",
+        "team_size": "large",
+        "release_cadence": "monthly",
+        "additional_context": "Needs 10-year support commitment"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "supply-chain-security-scorer",
+        "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+        "input": {
+          "library_description": "Java utility library, version 3.2.1. Multiple maintainers (8+). All releases signed with rotated GPG keys. Strong security policy with bug bounty program. Targets Java 8-21 with active testing on LTS and current versions. Perfect SemVer compliance over 10+ year history. LTS releases every 2 years with 5-year support. Excellent changelog. Used by major enterprises and open-source projects. Foundation backing from Eclipse Foundation.",
+          "project_security_level": "regulated",
+          "project_lifetime": "long_term",
+          "deployment_environment": "Java 17"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "obsolescence-risk-scorer",
+        "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+        "input": {
+          "library_description": "Java utility library, version 3.2.1. Multiple maintainers (8+). All releases signed with rotated GPG keys. Strong security policy with bug bounty program. Targets Java 8-21 with active testing on LTS and current versions. Perfect SemVer compliance over 10+ year history. LTS releases every 2 years with 5-year support. Excellent changelog. Used by major enterprises and open-source projects. Foundation backing from Eclipse Foundation.",
+          "project_lifetime": "long_term",
+          "deployment_environment": "Java 17",
+          "team_size": "large"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "api-stability-scorer",
+        "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+        "input": {
+          "library_description": "Java utility library, version 3.2.1. Multiple maintainers (8+). All releases signed with rotated GPG keys. Strong security policy with bug bounty program. Targets Java 8-21 with active testing on LTS and current versions. Perfect SemVer compliance over 10+ year history. LTS releases every 2 years with 5-year support. Excellent changelog. Used by major enterprises and open-source projects. Foundation backing from Eclipse Foundation.",
+          "release_cadence": "monthly",
+          "project_security_level": "regulated",
+          "team_size": "large"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "item": "Some JavaScript utility. Version 1.0.0. Appears to be maintained.",
+      "context": {
+        "security_level": "hobby",
+        "project_lifetime": "short_term",
+        "deployment_environment": "Node 18"
+      }
+    },
+    "compiledTasks": [
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "supply-chain-security-scorer",
+        "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+        "input": {
+          "library_description": "Some JavaScript utility. Version 1.0.0. Appears to be maintained.",
+          "project_security_level": "hobby",
+          "project_lifetime": "short_term",
+          "deployment_environment": "Node 18"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "obsolescence-risk-scorer",
+        "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+        "input": {
+          "library_description": "Some JavaScript utility. Version 1.0.0. Appears to be maintained.",
+          "project_lifetime": "short_term",
+          "deployment_environment": "Node 18",
+          "team_size": "medium"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "scalar.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "api-stability-scorer",
+        "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+        "input": {
+          "library_description": "Some JavaScript utility. Version 1.0.0. Appears to be maintained.",
+          "release_cadence": "monthly",
+          "project_security_level": "hobby",
+          "team_size": "medium"
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": null
+  }
+]

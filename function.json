@@ -1,0 +1,104 @@
+{
+  "type": "scalar.function",
+  "description": "Evaluates security and maintenance viability of software library adoption. Returns a normalized risk score from 0-1 where 0 indicates fatal security/maintenance flaws and 1 indicates strong trustworthiness and long-term viability. Evaluates supply chain security (cryptographic signing, maintainer governance, security policies), obsolescence risk (platform currency, maintenance cadence), and API stability guarantees (SemVer compliance, deprecation policies, LTS releases). Context-sensitive: same library scores differently for hobby vs. regulated projects, short-term MVP vs. 10-year infrastructure, team's release cadence.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "item": {
+        "type": "string"
+      },
+      "context": {
+        "type": "object",
+        "properties": {
+          "security_level": {
+            "type": "string",
+            "enum": [
+              "hobby",
+              "commercial",
+              "regulated"
+            ]
+          },
+          "project_lifetime": {
+            "type": "string",
+            "enum": [
+              "short_term",
+              "medium_term",
+              "long_term"
+            ]
+          },
+          "deployment_environment": {
+            "type": "string"
+          },
+          "team_size": {
+            "type": "string",
+            "enum": [
+              "solo",
+              "small",
+              "medium",
+              "large"
+            ]
+          },
+          "release_cadence": {
+            "type": "string",
+            "enum": [
+              "daily",
+              "weekly",
+              "monthly",
+              "quarterly"
+            ]
+          },
+          "additional_context": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "security_level",
+          "project_lifetime",
+          "deployment_environment"
+        ]
+      }
+    },
+    "required": [
+      "item",
+      "context"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "supply-chain-security-scorer",
+      "commit": "b8d9734ae977cc311ff83784414f598afbc96da0",
+      "input": {
+        "$starlark": "{'library_description': input['item'], 'project_security_level': input['context']['security_level'], 'project_lifetime': input['context']['project_lifetime'], 'deployment_environment': input['context']['deployment_environment']}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "obsolescence-risk-scorer",
+      "commit": "b0e27b1231b6a2fd335828ee3c2c0feaa6192096",
+      "input": {
+        "$starlark": "{'library_description': input['item'], 'project_lifetime': input['context']['project_lifetime'], 'deployment_environment': input['context']['deployment_environment'], 'team_size': input['context'].get('team_size', 'medium')}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "scalar.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "api-stability-scorer",
+      "commit": "a645fbe5e554211fd5d87466aea70a24978e9b54",
+      "input": {
+        "$starlark": "{'library_description': input['item'], 'release_cadence': input['context'].get('release_cadence', 'monthly'), 'project_security_level': input['context']['security_level'], 'team_size': input['context'].get('team_size', 'medium')}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    }
+  ]
+}
